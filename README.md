@@ -2,6 +2,8 @@
 
 SQL (MySQL) and Power BI analysis of 250 orders from Feb-Apr 2025.
 
+<img src="dashboard%20(2).png" alt="Power BI dashboard" width="900">
+
 ## Questions answered
 1. How much of the booked money is really completed?
 2. Which categories drive sales?
